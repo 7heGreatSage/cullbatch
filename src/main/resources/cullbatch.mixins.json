@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.cullbatch.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRenderManagerMixin",
+    "BlockEntityRenderManagerMixin",
+    "VertexConsumerProviderImmediateMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

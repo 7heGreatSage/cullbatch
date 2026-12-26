@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "cullbatch",
+  "version": "${version}",
+  "name": "CullBatch",
+  "description": "Two lightweight client rendering hooks: hierarchical ray-traced occlusion culling and immediate-mode draw call batching.",
+  "authors": [
+    "CullBatch"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.cullbatch.CullBatchClient"
+    ]
+  },
+  "mixins": [
+    "cullbatch.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
